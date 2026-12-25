@@ -1,78 +1,32 @@
-<p>
-  <a href="https://developerrehan.in/">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/rehan-mobile.svg" />
-      <img src="./assets/rehan.svg" width="100%" alt="Rehan Rao — Full-Stack Developer &amp; AI Engineer. Available for freelance work. Visit my portfolio." />
-    </picture>
-  </a>
-</p>
+<p align="center"><a href="https://developerrehan.in/"><picture><source media="(max-width: 640px)" srcset="./assets/horizon-small.svg" /><img width="100%" src="./assets/horizon.svg" alt="Rehan Rao, Full-Stack Developer and AI Engineer. Available for freelance projects." /></picture></a></p>
 
-I’m **Rehan Rao**, a full-stack developer and AI engineer based in Delhi NCR, India. I build business websites, launch SaaS products and automate workflows with **Python, FastAPI, React and Next.js**.
+<p align="center"><a href="mailto:rehan@developerrehan.in"><picture><source media="(max-width: 640px)" srcset="./assets/go-email-small.svg" /><img width="34%" src="./assets/go-email.svg" alt="Start a project by email" /></picture></a>&nbsp;<a href="https://developerrehan.in/"><picture><source media="(max-width: 640px)" srcset="./assets/go-portfolio-small.svg" /><img width="31%" src="./assets/go-portfolio.svg" alt="Visit my portfolio" /></picture></a>&nbsp;<a href="https://www.linkedin.com/in/rehan-rao-174993201/"><picture><source media="(max-width: 640px)" srcset="./assets/go-linkedin-small.svg" /><img width="31%" src="./assets/go-linkedin.svg" alt="Connect on LinkedIn" /></picture></a></p>
 
-When I evaluated language models at Appen, I spent a lot of time checking answers. I wanted to make that easier for podcast listeners, so I built a way to go from an AI answer straight to the original audio.
-
-[**Portfolio**](https://developerrehan.in/) &nbsp; · &nbsp; [**LinkedIn**](https://www.linkedin.com/in/rehan-rao-174993201/) &nbsp; · &nbsp; [**Start a project**](mailto:rehan@developerrehan.in)
+I’m **Rehan Rao**, a full-stack developer and AI engineer based in Delhi NCR, India. I build websites and SaaS products for small teams and automate the work that slows them down.
 
 ## Selected work
 
-<p>
-  <a href="https://github.com/rehan1608/podcast-qa-bot">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/podcast-mobile.svg" />
-      <img src="./assets/podcast.svg" width="100%" alt="Podcast Q&amp;A repository — Python, Whisper and retrieval-augmented generation" />
-    </picture>
-  </a>
-</p>
+<p align="center"><a href="https://github.com/rehan1608/podcast-qa-bot"><picture><source media="(max-width: 640px)" srcset="./assets/item-podcast-small.svg" /><img width="100%" src="./assets/item-podcast.svg" alt="Podcast Q&amp;A — Ask a question and jump to the source in the recording. Python and Whisper." /></picture></a></p>
 
-**[Podcast Q&A](https://github.com/rehan1608/podcast-qa-bot)** pairs each answer with a YouTube timestamp so you can hear the speaker’s words in context.
+<p align="center"><a href="https://github.com/rehan1608/interview-mate"><picture><source media="(max-width: 640px)" srcset="./assets/item-interview-small.svg" /><img width="49%" src="./assets/item-interview.svg" alt="Prep.AI — Next.js and Gemini mock interviews with downloadable feedback." /></picture></a>&nbsp;<a href="https://github.com/rehan1608/hronetask"><picture><source media="(max-width: 640px)" srcset="./assets/item-store-small.svg" /><img width="49%" src="./assets/item-store.svg" alt="Commerce API — FastAPI and MongoDB sample store backend for products and orders." /></picture></a></p>
 
 <details>
-<summary>How does the bot find the right timestamp?</summary>
+<summary><strong>Engineering notes and source code</strong></summary>
 
-Whisper produces a timestamped transcript. My Python code finds a matching passage, sends its text to the model and builds the YouTube link from its start time. The model never has to guess a timestamp.
+**[Podcast Q&A](https://github.com/rehan1608/podcast-qa-bot)** · I evaluated language models at Appen, so I care about making answers easy to verify. In this bot, [the Python code](https://github.com/rehan1608/podcast-qa-bot/blob/main/bot.py) takes the playback time directly from the matching Whisper transcript segment. The model never needs to guess a timestamp.
 
-[Read the retrieval and playback code](https://github.com/rehan1608/podcast-qa-bot/blob/main/bot.py)
+**[Prep.AI](https://github.com/rehan1608/interview-mate)** · Candidates paste a job description and practice for that role. The Next.js app guides them through an introduction and a technical discussion, then generates a PDF they can review later.
+
+**[Commerce API](https://github.com/rehan1608/hronetask)** · I built a sample FastAPI backend with product filters and paginated order history. It fetches product details alongside each order so the storefront can display the items in one request.
+
+[More projects on my portfolio](https://developerrehan.in/projects)
 
 </details>
 
-<p>
-  <a href="https://github.com/rehan1608/interview-mate">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/prep-ai-mobile.svg" />
-      <img src="./assets/prep-ai.svg" width="100%" alt="Prep.AI repository — Next.js, TypeScript and Gemini" />
-    </picture>
-  </a>
-</p>
+## Tools I use
 
-**[Prep.AI](https://github.com/rehan1608/interview-mate)** turns a job description into a mock interview. Candidates can review their answers and download a PDF report before their next round of practice.
+<p align="center"><picture><source media="(max-width: 640px)" srcset="./assets/stack-small.svg" /><img width="100%" src="./assets/stack.svg" alt="Python, FastAPI, React, Next.js, TypeScript, PostgreSQL and Docker" /></picture></p>
 
-<details>
-<summary>How does the interview adapt to the role?</summary>
+I’m available for **remote freelance work**. Email [rehan@developerrehan.in](mailto:rehan@developerrehan.in) with a short description of what you want to build and who it’s for.
 
-The target role and job description give Gemini context for the questions. I structured the session in stages, from a short introduction to a technical discussion. The Next.js interface shows progress through those stages and collects feedback in the final report.
-
-</details>
-
-<p>
-  <a href="https://github.com/rehan1608/hronetask">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/commerce-mobile.svg" />
-      <img src="./assets/commerce.svg" width="100%" alt="Commerce API repository — Python, FastAPI and MongoDB" />
-    </picture>
-  </a>
-</p>
-
-**[Commerce API](https://github.com/rehan1608/hronetask)** is a sample store backend built with FastAPI and MongoDB. Shoppers can search by name and size, place orders and look up past purchases.
-
-<details>
-<summary>What does the order history endpoint return?</summary>
-
-The endpoint looks up product details for each item in a shopper’s orders. The storefront can display a page of order history without making a separate request for every product.
-
-</details>
-
-## Work with me
-
-I’m available for remote freelance projects worldwide. If you have a product idea, an API to connect or a workflow that takes too many manual steps, tell me how it works today and what you want to change.
-
-**[rehan@developerrehan.in](mailto:rehan@developerrehan.in)** &nbsp; · &nbsp; [More projects](https://developerrehan.in/projects)
+<p align="center"><a href="mailto:rehan@developerrehan.in"><picture><source media="(max-width: 640px)" srcset="./assets/contact-small.svg" /><img width="100%" src="./assets/contact.svg" alt="Email Rehan Rao at rehan@developerrehan.in" /></picture></a></p>
